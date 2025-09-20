@@ -1,0 +1,5 @@
+{
+  "name": "AI Word Flashcards",
+  "description": "Generate beautiful, illustrated flashcards for any word using the Gemini AI. This tool is perfect for visual learners, educators, and anyone looking to build their vocabulary in a fun, engaging way.",
+  "requestFramePermissions": []
+}
